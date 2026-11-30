@@ -1,0 +1,131 @@
+{
+  "name": "ChillSpa",
+  "tagline": "ChillSpa - Thiên đường thư giãn",
+  "logo": "/images/logo-112j2.webp",
+  "logoWhite": "/images/logo-white-111j2.webp",
+  "favicon": "/images/favicon-143j2.webp",
+  "pageHeroBg": "/images/bg-default.webp",
+  "footerBg": "/images/bg-footer.webp",
+  "nav": [
+    {
+      "label": "Trang chủ",
+      "href": "/"
+    },
+    {
+      "label": "Về ChillSpa",
+      "href": "/gioi-thieu-24c.html"
+    },
+    {
+      "label": "Dịch vụ",
+      "href": "/goi-dau-duong-sinh-31c.html",
+      "children": [
+        {
+          "label": "Massage body",
+          "href": "/massage-body-28c.html"
+        },
+        {
+          "label": "Massage tay chân",
+          "href": "/massage-tay-chan-29c.html"
+        },
+        {
+          "label": "Massage cổ vai gáy",
+          "href": "/massage-co-vai-gay-30c.html"
+        },
+        {
+          "label": "Gội đầu dưỡng sinh",
+          "href": "/goi-dau-duong-sinh-31c.html"
+        }
+      ]
+    },
+    {
+      "label": "Tin tức",
+      "href": "/tin-tuc.html"
+    },
+    {
+      "label": "Liên hệ",
+      "href": "/lien-he.html"
+    }
+  ],
+  "services": [
+    {
+      "label": "Massage body",
+      "href": "/massage-body-28c.html"
+    },
+    {
+      "label": "Massage tay chân",
+      "href": "/massage-tay-chan-29c.html"
+    },
+    {
+      "label": "Massage cổ vai gáy",
+      "href": "/massage-co-vai-gay-30c.html"
+    },
+    {
+      "label": "Gội đầu dưỡng sinh",
+      "href": "/goi-dau-duong-sinh-31c.html"
+    }
+  ],
+  "contact": {
+    "company": "NAD Technologies",
+    "phone": "0859571638",
+    "phoneDisplay": "0859.571.638",
+    "email": "nad.duyna@gmail.com",
+    "zalo": "https://zalo.me/0859571638",
+    "facebook": "https://www.facebook.com/Saccapabha",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=10.8760099%2C106.6060001",
+    "mapEmbed": "https://maps.google.com/maps?q=10.8760099%2C106.6060001&output=embed",
+    "hours": "09:00 - 22:00"
+  },
+  "footer": {
+    "columns": [
+      {
+        "title": "Về chúng tôi",
+        "links": [
+          {
+            "label": "Giới thiệu",
+            "href": "/gioi-thieu-24c.html"
+          },
+          {
+            "label": "Liên hệ",
+            "href": "/lien-he.html"
+          },
+          {
+            "label": "Tin tức",
+            "href": "/tin-tuc.html"
+          }
+        ]
+      },
+      {
+        "title": "Danh mục",
+        "links": [
+          {
+            "label": "Massage body",
+            "href": "/massage-body-28c.html"
+          },
+          {
+            "label": "Massage tay chân",
+            "href": "/massage-tay-chan-29c.html"
+          },
+          {
+            "label": "Massage cổ vai gáy",
+            "href": "/massage-co-vai-gay-30c.html"
+          },
+          {
+            "label": "Gội đầu dưỡng sinh",
+            "href": "/goi-dau-duong-sinh-31c.html"
+          }
+        ]
+      }
+    ],
+    "copyright": "Copyright© 2026 ChillSpa",
+    "credit": {
+      "text": "Design & development by NAD",
+      "href": "https://nadtech.app/"
+    }
+  },
+  "bookingServices": [
+    "Massage body",
+    "Massage tay chân",
+    "Massage mặt",
+    "Gội đầu dưỡng sinh"
+  ]
+}

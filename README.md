@@ -125,8 +125,8 @@ docs/
   design-references/ # Screenshots
 .agents/skills/
   clone-website/    # Canonical skill and inspection reference
-.claude/commands/
-  clone-website.md  # Thin Claude Code bridge
+.claude/skills/clone-website/
+  SKILL.md          # Thin Claude Code bridge
 AGENTS.md           # Agent instructions (single source of truth)
 CLAUDE.md           # Claude Code config (imports AGENTS.md)
 ```
@@ -150,7 +150,7 @@ docker compose up dev --build # run the app in dev mode on port 3001
 
 ## Agent Support
 
-The project keeps one portable Agent Skill at `.agents/skills/clone-website/`. Codex, Cursor, and OpenCode read it directly. Claude Code uses the small command bridge at `.claude/commands/clone-website.md` so `/clone-website` and its arguments continue to work without exposing a duplicate skill to the other agents.
+The project keeps one portable Agent Skill at `.agents/skills/clone-website/`. Codex, Cursor, and OpenCode read it directly. Claude Code uses the thin skill bridge at `.claude/skills/clone-website/SKILL.md` (`/clone-website <url>`), which loads the canonical skill.
 
 ## Star History
 

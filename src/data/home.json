@@ -1,0 +1,249 @@
+{
+  "hero": [
+    {
+      "title": [
+        "Phục hồi năng lượng,",
+        "nuôi dưỡng sức khỏe tự nhiên"
+      ],
+      "text": "Mỗi liệu trình đều được trực tiếp thực hiện bởi đội ngũ chuyên gia trị liệu dày dạn kinh nghiệm, được đào tạo bài bản và sở hữu chứng nhận Đông y.",
+      "image": "/images/banner-2-114j2.webp",
+      "cta": {
+        "label": "Xem chi tiết",
+        "href": "/gioi-thieu-24c.html"
+      }
+    },
+    {
+      "title": [
+        "Liệu pháp cá nhân hóa"
+      ],
+      "text": "Mỗi cơ thể là một bản thể riêng biệt. Vì vậy, các liệu trình tại 9Spa được cá nhân hóa dựa trên thể trạng và nhu cầu sức khỏe, nhằm mang lại sự phục hồi tối ưu và cảm giác hài lòng trọn vẹn.",
+      "image": "/images/banner-1-113j2.webp",
+      "cta": {
+        "label": "Xem chi tiết",
+        "href": "/gioi-thieu-24c.html"
+      }
+    }
+  ],
+  "about": {
+    "title": "Giới thiệu về ChillSpa",
+    "image": "/images/faq-1-117j2.webp",
+    "paragraphs": [
+      "Với tiêu chí <strong>“tận tâm chăm sóc tâm hồn bạn”</strong>, ChillSpa không chỉ mang đến sự thư giãn mà còn là hành trình chữa lành cơ thể và cân bằng tâm trí. Mỗi liệu trình được cá nhân hóa để đáp ứng nhu cầu riêng biệt của khách hàng, đem lại hiệu quả phục hồi tối ưu và trải nghiệm trọn vẹn.",
+      "Đội ngũ kỹ thuật viên giàu kinh nghiệm luôn lắng nghe, kết hợp tinh hoa trị liệu truyền thống cùng phương pháp hiện đại, giúp bạn tìm lại sự cân bằng, tái tạo năng lượng và tận hưởng cuộc sống khỏe mạnh, an yên hơn."
+    ],
+    "stats": [
+      {
+        "value": 21207,
+        "suffix": "+",
+        "label": "Khách hàng hài lòng"
+      },
+      {
+        "value": 20,
+        "suffix": "+",
+        "label": "Chuyên viên trị liệu"
+      },
+      {
+        "value": 5,
+        "suffix": "+",
+        "label": "Năm kinh nghiệm"
+      },
+      {
+        "value": 12,
+        "suffix": "+",
+        "label": "Phòng trị liệu"
+      }
+    ]
+  },
+  "services": {
+    "title": "Dịch vụ nổi bật tại ChillSpa",
+    "description": "Với tiêu chí <strong>“tận tâm chăm sóc tâm hồn bạn”</strong>, ChillSpa không chỉ mang đến sự thư giãn mà còn là hành trình chữa lành cơ thể và cân bằng tâm trí. Mỗi liệu trình được cá nhân hóa để đáp ứng nhu cầu riêng biệt của khách hàng, đem lại hiệu quả phục hồi tối ưu và trải nghiệm trọn vẹn.",
+    "items": [
+      {
+        "title": "Massage trị liệu cổ vai gáy",
+        "description": "Thư giãn giúp bạn tìm lại sự cân bằng cho cả cơ thể và tâm trí sau những giờ làm việc căng thẳng",
+        "steps": [
+          "Bước 1: Đón tiếp và Chuẩn bị",
+          "Bước 2: Làm ấm vùng cổ – vai – gáy",
+          "Bước 3: Massage cổ – vai – gáy chuyên sâu",
+          "Bước 4: Massage đầu và mặt nhẹ nhàng",
+          "Bước 5: Chườm gối thảo dược và thư giãn kết thúc",
+          "Bước 6: Phục hồi năng lượng"
+        ],
+        "image": "/images/service-1-132j2.webp",
+        "href": "/massage-co-vai-gay-30c.html"
+      },
+      {
+        "title": "Gội đầu dưỡng sinh",
+        "description": "Bạn sẽ cảm nhận được da đầu sạch khỏe, tinh thần sảng khoái và mái tóc mềm mượt như được “hồi sinh”.",
+        "steps": [
+          "Bước 1: Tẩy trang – Làm sạch khởi đầu",
+          "Bước 2: Rửa mặt sạch sâu",
+          "Bước 3: Tẩy tế bào chết",
+          "Bước 4: Massage mặt thư giãn",
+          "Bước 5: Massage cổ – vai – gáy",
+          "Bước 6: Đắp mặt nạ dưỡng da",
+          "Bước 7: Gội đầu bằng thảo dược thiên nhiên",
+          "Bước 8: Xả tóc dưỡng mềm",
+          "Bước 9: Sấy tạo kiểu – Kết thúc liệu trình"
+        ],
+        "image": "/images/service-2-142j2.webp",
+        "href": "/goi-dau-duong-sinh-31c.html"
+      },
+      {
+        "title": "Massage Chân",
+        "description": "Chỉ sau một lần massage, đôi chân trở nên nhẹ nhàng, tinh thần thoải mái, cơ thể được thả lỏng hoàn toàn.",
+        "steps": [
+          "Bước 1: Đón tiếp và Chuẩn bị",
+          "Bước 2: Ngâm chân thảo dược và Chườm gối nóng thảo dược",
+          "Bước 3: Massage bắp chân và bàn chân chuyên sâu",
+          "Bước 4: Massage bằng dầu nóng thảo dược",
+          "Bước 5: Massage đầu – vai – cổ và thả lỏng toàn thân",
+          "Bước 6: Phục hồi năng lượng"
+        ],
+        "image": "/images/service-3-141j2.webp",
+        "href": "/massage-tay-chan-29c.html"
+      },
+      {
+        "title": "Massage body",
+        "description": "Các động tác xoa bóp và lăn cơ kích thích lưu thông máu, giúp oxy và dưỡng chất được vận chuyển đến các cơ quan tốt hơn.",
+        "steps": [
+          "Bước 1: Đón tiếp và chuẩn bị",
+          "Bước 2: Massage lưng – vai – gáy chuyên sâu",
+          "Bước 3: Massage chân – bắp đùi",
+          "Bước 4: Massage vùng bụng (tùy chọn) và chườm gối nóng thảo dược",
+          "Bước 5: Massage đầu – vai – cổ và kết thúc"
+        ],
+        "image": "/images/service-4-138j2.webp",
+        "href": "/massage-body-28c.html"
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Lợi ích vượt trội khi sử dụng dịch vụ tại ChillSpa",
+    "description": "Massage tại ChillSpa là dịch vụ chăm sóc sức khỏe cao cấp, kết hợp giữa kỹ thuật trị liệu chuyên sâu, không gian riêng tư và quy trình an toàn. Không chỉ mang lại cảm giác thư giãn tức thì, massage tại ChillSpa còn đem đến nhiều lợi ích thiết thực cho sức khỏe thể chất và tinh thần. Dưới đây là những lợi ích vượt trội khi trải nghiệm dịch vụ massage tại ChillSpa",
+    "items": [
+      "Thư giãn sâu, giảm căng thẳng hiệu quả",
+      "Giảm đau mỏi cơ – xương – khớp",
+      "Cải thiện tuần hoàn máu & trao đổi chất",
+      "Nâng cao chất lượng giấc ngủ",
+      "Liệu trình cá nhân hóa, an toàn",
+      "Không gian VIP riêng tư, đẳng cấp"
+    ],
+    "images": [
+      "/images/content-1-122j2.webp",
+      "/images/content-2-116j2.webp"
+    ]
+  },
+  "space": {
+    "title": "Không gian bên trong ChillSpa",
+    "description": "ChillSpa mang đến không gian thư giãn, yên tĩnh, nơi bạn có thể tạm gác lại mọi lo toan và tận hưởng sự chăm sóc tận tâm. Với thiết kế tinh tế, ánh sáng dịu nhẹ và hương thơm thư giãn, mỗi góc nhỏ tại ChillSpa đều được tạo ra để mang lại cảm giác bình yên và dễ chịu cho quý khách.",
+    "images": [
+      "/images/khong-gian-1-126j2.webp",
+      "/images/khong-gian-2-120j2.webp",
+      "/images/khong-gian-3-123j2.webp",
+      "/images/khong-gian-4-119j2.webp",
+      "/images/khong-gian-5-118j2.webp",
+      "/images/khong-gian-6-125j2.webp",
+      "/images/khong-gian-7-121j2.webp",
+      "/images/khong-gian-8-127j2.webp",
+      "/images/khong-gian-9-124j2.webp",
+      "/images/khong-gian-10-129j2.webp",
+      "/images/khong-gian-11-128j2.webp",
+      "/images/khong-gian-12-130j2.webp"
+    ]
+  },
+  "pricing": {
+    "title": "Bảng giá dịch vụ tại ChillSpa",
+    "description": "ChillSpa cung cấp đa dạng các gói dịch vụ massage với mức giá hợp lý, phù hợp với mọi nhu cầu của khách hàng. Dưới đây là bảng giá chi tiết các dịch vụ của chúng tôi",
+    "images": [
+      "/images/gia-1-115j2.webp",
+      "/images/gia-1-115j2.webp",
+      "/images/gia-1-115j2.webp",
+      "/images/gia-1-115j2.webp"
+    ]
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp?",
+    "description": "ChillSpa là địa chỉ massage uy tín tại TP.HCM, cung cấp đa dạng các dịch vụ massage chuyên nghiệp với đội ngũ kỹ thuật viên giàu kinh nghiệm. Chúng tôi cam kết mang đến trải nghiệm thư giãn và chăm sóc sức khỏe tốt nhất cho khách hàng.",
+    "image": "/images/faq-1-117j2.webp",
+    "items": [
+      {
+        "q": "Có nên đặt lịch hẹn trước khi đến ChillSpa không?",
+        "a": "Để có trải nghiệm tốt nhất và không phải chờ đợi trong những khung giờ cao điểm, ChillSpa khuyến khích quý khách nên đặt lịch ít nhất 2 giờ trước khi tới. Quý khách có thể đặt lịch dễ dàng qua Hotline, Fanpage hoặc biểu mẫu trên website."
+      },
+      {
+        "q": "Các dịch vụ tại ChillSpa có phù hợp cho nam giới không?",
+        "a": "Chắc chắn rồi. ChillSpa cung cấp các gói trị liệu được thiết kế chuyên biệt phù hợp cho cả nam và nữ. Rất nhiều khách hàng nam giới đã chọn chúng tôi để phục hồi thể lực và giảm đau nhức cổ vai gáy."
+      },
+      {
+        "q": "Bao lâu thì tôi nên trải nghiệm dịch vụ massage một lần?",
+        "a": "Tuỳ thuộc vào tình trạng sức khoẻ cá nhân và áp lực công việc, nhân viên của ChillSpa sẽ chỉ định tần suất phù hợp. Nhìn chung, duy trì massage trị liệu 1-2 lần/tuần là lý tưởng để giữ tinh thần sảng khoái và hệ cơ bắp linh hoạt."
+      },
+      {
+        "q": "Phụ nữ mang thai có thể sử dụng dịch vụ massage không?",
+        "a": "ChillSpa có các gói dịch vụ Massage Mẹ Bầu với kỹ thuật viên lành nghề, đảm bảo an toàn tuyệt đối. Để tốt nhất cho tuần thai, bạn nên qua tuần 12 của thai kỳ và thông báo trước tình trạng của thai nhi để chuyên viên tư vấn kỹ càng."
+      },
+      {
+        "q": "ChillSpa có không gian riêng tư dành cho cặp đôi không?",
+        "a": "Chúng tôi rất trân trọng sự riêng tư của khách hàng nên ChillSpa luôn cung cấp các phòng VIP đôi (Couple Room) cực kỳ lãng mạn và yên tĩnh. Quý khách vui lòng yêu cầu trước khi đặt lịch để chúng tôi sắp xếp và chuẩn bị chu đáo nhất."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Khách hàng nói về chúng tôi",
+    "description": "Hơn 20.000 khách hàng đã tin tưởng và lựa chọn ChillSpa để chăm sóc sức khỏe và thư giãn tinh thần. Dưới đây là một vài chia sẻ từ khách hàng của chúng tôi",
+    "items": [
+      {
+        "text": "Một trải nghiệm thật sự đáng nhớ …khi vừa kết thúc hành trình du lịch ở Châu Âu mình có cơ hội đên ChillSpa …thật sự thoải mái …máy bạn Ktv rất ok làm rất rất tốt …lễ tân rất nhiệt tình…phòng spa sạh sẽ và thoải mái …thanks ChillSpa rất nhiều có dịp quay lại saigon mình sẽ trải nhiệm…kiểu cách thiết kế của Spa rất rất tuyệt vời",
+        "name": "Văn Anh",
+        "avatar": "/images/testimonial-1-134j2.webp",
+        "date": "12-02-2026"
+      },
+      {
+        "text": "Really lovely place, modern and clean - reminded me of spas back in the UK. I had a hair shampoo treatment (basically a Japanese head spa) and it was INCREDIBLE. I was fighting sleep at the end, and honestly my hair has never felt so clean!!",
+        "name": "Georgia Hughes",
+        "avatar": "/images/testimonial-2-131j2.webp",
+        "date": "22-12-2025"
+      },
+      {
+        "text": "I recently visited ChillSpa and was quite impressed with the overall experience. The staff were friendly and professional, making me feel comfortable from the moment I arrived. The facilities were clean and relaxing, and the treatment rooms were well-prepared. I tried their which was both soothing and effective.",
+        "name": "Ngan123",
+        "avatar": "/images/testimonial-3-133j2.webp",
+        "date": "29-12-2025"
+      },
+      {
+        "text": "Cuối tuần đến ChillSpa phục hồi thân, tâm & trí thư giãn, thoải mái, thiết kế của ChillSpa tinh tế, nhẹ nhàng, nhân viên nhiệt tình, tay nghề cao. 10 điểm nha, sẽ quay lại hàng tuần.",
+        "name": "Thanh Thủy",
+        "avatar": "/images/testimonial-4-140j2.webp",
+        "date": "12-02-2026"
+      },
+      {
+        "text": "Một trải nghiệm thật sự đáng nhớ …khi vừa kết thúc hành trình du lịch ở Châu Âu mình có cơ hội đên ChillSpa …thật sự thoải mái …máy bạn Ktv rất ok làm rất rất tốt …lễ tân rất nhiệt tình…phòng spa sạh sẽ và thoải mái …thanks ChillSpa rất nhiều có dịp quay lại saigon mình sẽ trải nhiệm…kiểu cách thiết kế của Spa rất rất tuyệt vời",
+        "name": "Văn Anh",
+        "avatar": "/images/testimonial-5-137j2.webp",
+        "date": "12-02-2026"
+      },
+      {
+        "text": "Really lovely place, modern and clean - reminded me of spas back in the UK. I had a hair shampoo treatment (basically a Japanese head spa) and it was INCREDIBLE. I was fighting sleep at the end, and honestly my hair has never felt so clean!!",
+        "name": "Georgia Hughes",
+        "avatar": "/images/testimonial-6-135j2.webp",
+        "date": "22-12-2025"
+      },
+      {
+        "text": "I recently visited ChillSpa and was quite impressed with the overall experience. The staff were friendly and professional, making me feel comfortable from the moment I arrived. The facilities were clean and relaxing, and the treatment rooms were well-prepared. I tried their which was both soothing and effective. Prices are reasonable compared to other spas in the area, though waiting times can be slightly long during peak hours. Overall, I would recommend this spa for anyone looking for a relaxing and professional service.",
+        "name": "Ngan123",
+        "avatar": "/images/testimonial-7-139j2.webp",
+        "date": "29-12-2025"
+      },
+      {
+        "text": "Cuối tuần đến ChillSpa phục hồi thân, tâm & trí thư giãn, thoải mái, thiết kế của ChillSpa tinh tế, nhẹ nhàng, nhân viên nhiệt tình, tay nghề cao. 10 điểm nha, sẽ quay lại hàng tuần.",
+        "name": "Thanh Thủy",
+        "avatar": "/images/testimonial-8-136j2.webp",
+        "date": "12-02-2026"
+      }
+    ]
+  },
+  "news": {
+    "title": "Tin tức mới"
+  }
+}

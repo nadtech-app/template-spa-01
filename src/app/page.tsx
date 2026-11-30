@@ -1,9 +1,19 @@
+import { HeroSlider } from "@/components/sites/chillspa/interactive";
+import { About, Benefits, BookingMap, Faq, LatestNews, Pricing, Services, Space, Testimonials } from "@/components/sites/chillspa/home";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <>
+      <HeroSlider />
+      <About />
+      <Services />
+      <Benefits />
+      <Space />
+      <Pricing />
+      <Faq />
+      <Testimonials />
+      <LatestNews />
+      <BookingMap />
+    </>
   );
 }
